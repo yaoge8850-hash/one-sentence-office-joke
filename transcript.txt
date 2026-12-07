@@ -1,0 +1,5 @@
+$ python3 main.py
+
+My manager scheduled a meeting to discuss why we have too many meetings, then scheduled a follow-up to discuss the first meeting.
+
+[exit code: 0, 1 line]
